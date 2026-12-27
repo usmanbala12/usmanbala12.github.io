@@ -3,38 +3,29 @@
   background: #f9f9f9;
   color: #26323a;
   &__inner { width: min(90%, 960px); margin: 0 auto; }
-  &__hero { display: grid; grid-template-columns: 1fr; padding-bottom: 48px; }
+  &__hero { padding-bottom: 40px; }
   &__hero h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.04; letter-spacing: -0.04em; margin: 18px 0; }
-  &__hero p { max-width: 590px; }
-  &__eyebrow, &__meta, &__section-heading p { font-family: 'Inter', sans-serif; color: #526c7c; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
-  &__lead { font-size: 1.4rem; line-height: 1.4; }
-  &__links { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 24px; }
-  &__links a, &__text-link, &__project-grid a, &-certificate a { color: #17658b; font-family: 'Inter', sans-serif; font-size: .88rem; font-weight: 600; }
-  &__nav { display: flex; flex-wrap: wrap; gap: 12px 25px; border-top: 1px solid #cad5d9; border-bottom: 1px solid #cad5d9; padding: 18px 0; font-family: 'Inter', sans-serif; font-size: .85rem; }
-  &__nav a:hover, a:hover { text-decoration: underline; }
-  &__section { display: grid; grid-template-columns: 1fr 2fr; gap: 50px; margin: 0 !important; padding: 65px 0; border-bottom: 1px solid #d7e0e2; scroll-margin-top: 90px; }
-  &__section-heading h2 { font-size: 1.8rem; line-height: 1.2; margin: 10px 0; }
-  &__section-heading p, &__meta { margin: 0 0 10px; }
-  &__entry + &__entry { border-top: 1px solid #dce5e7; padding-top: 25px; margin-top: 25px; }
-  &__body h3 { font-size: 1.25rem; margin: 0 0 5px; line-height: 1.3; }
-  &__body p { margin: 8px 0; }
-  &__institution { color: #526c7c; }
-  &__project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
-  &__project-image { display: block; width: 100%; height: auto; margin: 14px 0; }
-  &__project-grid article { border-top: 2px solid #91b7bf; padding-top: 18px; }
+  &__eyebrow, &__meta { font-family: 'Inter', sans-serif; color: #526c7c; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+  &__lead { max-width: 590px; font-size: 1.2rem; line-height: 1.5; }
+  &__section { display: grid; grid-template-columns: 1fr 2fr; gap: 50px; margin: 0 !important; padding: 48px 0; border-top: 1px solid #d7e0e2; }
+  &__section-heading h2 { font-size: 1.8rem; line-height: 1.2; margin: 0; }
+  &__cards { display: grid; gap: 16px; min-width: 0; }
+  &__entry { min-width: 0; padding: 22px; border: 1px solid #d7e0e2; background: #fff; }
+  &__meta { margin: 0 0 10px; }
+  &__entry h3 { font-size: 1.25rem; margin: 0 0 5px; line-height: 1.3; }
+  &__entry p:not(.academic__meta) { margin: 8px 0; }
+  &__text-link, &-certificate a { color: #17658b; font-family: 'Inter', sans-serif; font-size: .88rem; font-weight: 600; }
   &-certificate { margin-top: 15px; font-family: 'Inter', sans-serif; font-size: .88rem; }
   &-certificate summary { color: #17658b; font-weight: 600; cursor: pointer; width: fit-content; }
   &-certificate__content { margin-top: 12px; }
   &-certificate img { display: block; width: 100%; height: auto; margin: 16px 0 10px; }
   &-certificate iframe { display: block; width: 100%; height: 480px; border: 1px solid #cad5d9; background: white; margin-bottom: 10px; }
+  a:hover, summary:hover { text-decoration: underline; }
   a:focus-visible, summary:focus-visible { outline: 3px solid #287c91; outline-offset: 4px; }
   @media (max-width: 700px) {
     padding-top: 110px;
-    &__hero, &__section { grid-template-columns: 1fr; gap: 25px; }
-    &__hero { padding-bottom: 35px; }
-    &__section { padding: 45px 0; }
-    &__project-grid { grid-template-columns: 1fr; }
-    &-certificate img { display: block; width: 100%; height: auto; margin: 16px 0 10px; }
-  &-certificate iframe { height: 360px; }
+    &__hero { padding-bottom: 30px; }
+    &__section { grid-template-columns: 1fr; gap: 20px; padding: 35px 0; }
+    &-certificate iframe { height: 360px; }
   }
 }

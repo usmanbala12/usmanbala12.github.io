@@ -7,85 +7,39 @@ permalink: /academic/
 <main class="academic">
   <div class="academic__inner">
     <div class="academic__hero">
-      <div>
-        <p class="academic__eyebrow">Academic profile · Kano, Nigeria</p>
-        <h1>Usman Bala Usman</h1>
-        <p class="academic__lead">Software engineer interested in building intelligent, data-intensive systems.</p>
-        <p>My work spans distributed computing, cloud-native software and machine learning systems, with a particular interest in how intelligent components can make software more useful at scale.</p>
-        <div class="academic__links"><a href="mailto:contact.usmanusman@gmail.com">Get in touch ↗</a><a href="https://github.com/usmanbala12">GitHub ↗</a><a href="https://linkedin.com/in/usmanbala">LinkedIn ↗</a></div>
-      </div>
+      <p class="academic__eyebrow">Academic &amp; certificates</p>
+      <h1>Learning, documented.</h1>
+      <p class="academic__lead">A collection of my academic qualifications, certificates and evidence of research and community work.</p>
     </div>
 
-    <nav class="academic__nav" aria-label="Academic page sections">
-      <a href="#education">Education</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a><a href="#certifications">Certifications</a><a href="#service">Service</a>
-    </nav>
-
-    <section id="education" class="academic__section">
-      <div class="academic__section-heading"><p>Background</p><h2>Education</h2></div>
-      <div class="academic__body">
-        <article class="academic__entry"><p class="academic__meta">2019–2024 · Kano, Nigeria</p><h3>B.Sc. Software Engineering</h3><p class="academic__institution">Bayero University</p><p>First Class Honours · CGPA 4.52/5.00 · Thesis grade A</p><p>Coursework included distributed systems, cloud computing, artificial intelligence, algorithms, operating systems and database systems.</p>
+    <section class="academic__section" aria-labelledby="education-heading">
+      <div class="academic__section-heading"><h2 id="education-heading">Education</h2></div>
+      <div class="academic__body academic__cards">
+        <article class="academic__entry"><p class="academic__meta">Bayero University · 2019–2024</p><h3>B.Sc. Software Engineering</h3><p>First Class Honours · CGPA 4.52/5.00</p>
           {% include academic-certificate.html label="degree certificate" files="/assets/Copy of degree cert.pdf" pdf=true %}
           {% include academic-certificate.html label="academic transcript" id="1xUmKnyHbMPuW9aMCznRNbETuqQebBJ21" %}
         </article>
       </div>
     </section>
 
-    <section id="research" class="academic__section">
-      <div class="academic__section-heading"><p>Inquiry &amp; design</p><h2>Research</h2></div>
-      <div class="academic__body">
-        <article class="academic__entry"><p class="academic__meta">Undergraduate research · May 2024</p><h3>A web-based Python learning platform</h3><p class="academic__institution">Bayero University · Supervisors: Dr. S. Muhammad and S. M. Aliyu</p><p>Designed and built an interactive learning platform with a Go backend and an in-browser Python interpreter. The project combined stakeholder research, human-computer interaction principles and real-time code execution.</p><a class="academic__text-link" href="https://drive.google.com/file/d/1DmPZpquMZhEsBW-MAAwT7o_xr_snd--h/view" target="_blank" rel="noopener noreferrer">Read the thesis ↗</a></article>
-        <article class="academic__entry"><p class="academic__meta">Design project · February 2024</p><h3>Python programming assistant</h3><p>Evaluated small language models for code generation and developed a resource-efficient programming assistant for interactive use.</p></article>
-        <article class="academic__entry"><p class="academic__meta">UI/UX research · December 2022</p><h3>Biometrics attendance system</h3><p class="academic__institution">Bayero University · Supervisor: Dr. Ahmad Said</p><p>Conducted stakeholder interviews and developed interactive prototypes using a human-centered, iterative design process.</p></article>
-      </div>
-    </section>
-
-    <section id="projects" class="academic__section">
-      <div class="academic__section-heading"><p>Selected work</p><h2>Projects</h2></div>
-      <div class="academic__body academic__project-grid">
-        <article><p class="academic__meta">Reinforcement learning · Research prototype</p><h3>Cell Sleep RL</h3><p>A simulation study exploring traffic-aware base station sleep scheduling to reduce cellular network energy use while maintaining service.</p><a href="https://github.com/usmanbala12/cell-sleep-rl">View project ↗</a></article>
-        <article><p class="academic__meta">Machine learning · 2025</p><h3>Sentiment analysis</h3><p>A logistic regression classifier trained on the Sentiment140 dataset, with a Streamlit interface.</p><a href="https://github.com/usmanbala12/sentiment-analysis">View project ↗</a></article>
-        <article><p class="academic__meta">Machine learning · 2025</p><h3>Auto MPG predictor</h3><p>A regression project exploring feature engineering and model selection for fuel-efficiency prediction.</p><a href="https://github.com/usmanbala12/auto-mpg-predictor">View project ↗</a></article>
-        <article><p class="academic__meta">Learning platform · 2024</p><h3>Python Online</h3><img class="academic__project-image" src="{{ "/assets/pythonOnline_screen_grab.jpeg" | relative_url }}" alt="Screenshot of the Python Online learning platform" loading="lazy"><p>An interactive platform for learning Python with in-browser code execution.</p><a href="https://github.com/usmanbala12/pythononline">View project ↗</a></article>
-        <article><p class="academic__meta">Document processing · 2024</p><h3>PaperMind</h3><p>A desktop application for searchable document digitization using OCR.</p><a href="https://github.com/usmanbala12/papermind">View project ↗</a></article>
-      </div>
-    </section>
-
-    <section id="experience" class="academic__section">
-      <div class="academic__section-heading"><p>Practice</p><h2>Experience</h2></div>
-      <div class="academic__body">
-        <article class="academic__entry"><p class="academic__meta">Software engineer</p><h3>IPI Solution Nig. Ltd.</h3><p>Built distributed services with Spring Boot, Kafka and Docker, and developed an OCR- and LLM-assisted data migration pipeline.</p></article>
-        <article class="academic__entry"><p class="academic__meta">Backend engineering intern · 2022</p><h3>Flexisaf Edusoft Limited</h3><p>Developed backend services and worked with Java, Spring and SQL databases.</p></article>
-      </div>
-    </section>
-
-    <section id="teaching" class="academic__section">
-      <div class="academic__section-heading"><p>Education &amp; training</p><h2>Teaching experience</h2></div>
-      <div class="academic__body">
-        <article class="academic__entry"><p class="academic__meta">Professional trainer, part-time · January 2025–September 2026</p><h3>Jobberman Nigeria</h3><p>Delivered soft skills and employability training to over 5,000 individuals.</p></article>
-      </div>
-    </section>
-
-    <section id="certifications" class="academic__section">
-      <div class="academic__section-heading"><p>Continued learning</p><h2>Certifications &amp; tests</h2></div>
-      <div class="academic__body">
-        <article class="academic__entry"><p class="academic__meta">Jobberman Nigeria</p><h3>Soft Skills</h3>{% include academic-certificate.html label="Jobberman soft skills certificate" id="17b9WX4EmrPagXLHKE_6Xbe5h5muTkCed" %}</article>
+    <section class="academic__section" aria-labelledby="certificates-heading">
+      <div class="academic__section-heading"><h2 id="certificates-heading">Certificates</h2></div>
+      <div class="academic__body academic__cards">
         <article class="academic__entry"><p class="academic__meta">DeepLearning.AI · January 2026</p><h3>Supervised Machine Learning: Regression and Classification</h3>{% include academic-certificate.html label="machine learning certificate" files="/assets/linear and logistic regression.png" %}</article>
         <article class="academic__entry"><p class="academic__meta">University of Helsinki · November 2025</p><h3>DevOps with Kubernetes</h3>{% include academic-certificate.html label="Kubernetes certificate" files="/assets/certificate kub.png" %}</article>
-        <article class="academic__entry"><p class="academic__meta">Coursera · October 2025</p><h3>Google Cloud Digital Leader</h3></article>
-        <article class="academic__entry"><p class="academic__meta">University of Helsinki · May 2025</p><h3>DevOps with Docker and Docker Compose</h3>{% include academic-certificate.html label="Docker certificate" files="/assets/Copy of Devops with docker 1.png|/assets/Copy of Devops with docker 2.png|/assets/Copy of Devops with docker 3.png" %}</article>
+        <article class="academic__entry"><p class="academic__meta">University of Helsinki · May 2025</p><h3>DevOps with Docker and Docker Compose</h3>{% include academic-certificate.html label="Docker certificates" files="/assets/Copy of Devops with docker 1.png|/assets/Copy of Devops with docker 2.png|/assets/Copy of Devops with docker 3.png" %}</article>
         <article class="academic__entry"><p class="academic__meta">December 2024</p><h3>IELTS · Band 8.0/9.0</h3>{% include academic-certificate.html label="IELTS certificate" id="1qAThtiGefQX6eBXvPJ38Iuk2S9RUU-po" %}</article>
         <article class="academic__entry"><p class="academic__meta">University of Helsinki · November 2022</p><h3>Full Stack Open</h3>{% include academic-certificate.html label="Full Stack Open certificate" files="/assets/Copy of certificate-fullstack.png" %}</article>
-        <article class="academic__entry"><p class="academic__meta">Harvard University, edX · December 2021</p><h3>CS50: Introduction to AI with Python</h3></article>
+        <article class="academic__entry"><p class="academic__meta">Jobberman Nigeria</p><h3>Soft Skills</h3>{% include academic-certificate.html label="Jobberman soft skills certificate" id="17b9WX4EmrPagXLHKE_6Xbe5h5muTkCed" %}</article>
       </div>
     </section>
 
-    <section id="service" class="academic__section">
-      <div class="academic__section-heading"><p>Community</p><h2>Leadership &amp; service</h2></div>
-      <div class="academic__body">
-        <article class="academic__entry"><h3>DevOps mentor</h3><p class="academic__institution">ElevateHer Training Space Ltd.</p><p>Mentored learners in DevOps, Linux, networking and scripting.</p>{% include academic-certificate.html label="ElevateHer volunteer appreciation certificate" files="/assets/ElevateHer_volunteer.png" %}</article>
-        <article class="academic__entry"><h3>Technical committee chairman</h3><p class="academic__institution">Muslim Students’ Society of Nigeria, Bayero University · 2023–2024</p><p>Led digital initiatives supporting society operations.</p></article>
-        <article class="academic__entry"><h3>GDSC core team member</h3><p class="academic__institution">Google Developer Student Clubs, Bayero University · 2020–2021</p>{% include academic-certificate.html label="GDSC core team appreciation certificate" files="/assets/GDSC Core Team Certificate.png" %}</article>
-        <article class="academic__entry"><h3>AI/ML Study Jams facilitator</h3><p class="academic__institution">Google Developer Students Club, Bayero University · 2022</p><p>Facilitated peer learning sessions on machine learning concepts and practical applications.</p></article>
+    <section class="academic__section" aria-labelledby="research-community-heading">
+      <div class="academic__section-heading"><h2 id="research-community-heading">Research &amp; community</h2></div>
+      <div class="academic__body academic__cards">
+        <article class="academic__entry"><p class="academic__meta">Bayero University · May 2024</p><h3>A web-based Python learning platform</h3><a class="academic__text-link" href="https://drive.google.com/file/d/1DmPZpquMZhEsBW-MAAwT7o_xr_snd--h/view" target="_blank" rel="noopener noreferrer">Read the thesis ↗</a></article>
+        <article class="academic__entry"><p class="academic__meta">ElevateHer Training Space Ltd.</p><h3>DevOps mentor</h3>{% include academic-certificate.html label="ElevateHer volunteer appreciation certificate" files="/assets/ElevateHer_volunteer.png" %}</article>
+        <article class="academic__entry"><p class="academic__meta">Google Developer Student Clubs, Bayero University · 2020–2021</p><h3>Core team member</h3>{% include academic-certificate.html label="GDSC core team appreciation certificate" files="/assets/GDSC Core Team Certificate.png" %}</article>
       </div>
     </section>
   </div>
