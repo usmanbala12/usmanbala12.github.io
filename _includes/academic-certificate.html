@@ -1,0 +1,16 @@
+<details class="academic-certificate">
+  <summary>View {{ include.label }}</summary>
+  <div class="academic-certificate__content">
+    {% if include.id %}
+    <iframe src="https://drive.google.com/file/d/{{ include.id }}/preview" title="{{ include.label }}" loading="lazy" allow="fullscreen"></iframe>
+    <a href="https://drive.google.com/file/d/{{ include.id }}/view" target="_blank" rel="noopener noreferrer">Open {{ include.label }} in Google Drive ↗</a>
+    {% else %}
+    {% assign files = include.files | split: '|' %}
+    {% for file in files %}
+    {% assign file_url = file | relative_url | replace: ' ', '%20' %}
+    {% if include.pdf %}<iframe src="{{ file_url }}" title="{{ include.label }}" loading="lazy"></iframe>{% else %}<img src="{{ file_url }}" alt="{{ include.label }}{% if files.size > 1 %} {{ forloop.index }} of {{ files.size }}{% endif %}" loading="lazy">{% endif %}
+    <a href="{{ file_url }}" target="_blank" rel="noopener noreferrer">Open {{ include.label }}{% if files.size > 1 %} {{ forloop.index }}{% endif %} ↗</a>
+    {% endfor %}
+    {% endif %}
+  </div>
+</details>
