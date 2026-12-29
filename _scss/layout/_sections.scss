@@ -17,6 +17,7 @@
     box-sizing: border-box;
     padding: 0.5rem 1rem;
     flex-basis: 100%;
+    display: flex;
 
     @media screen and (min-width: $screen-lg) {
       flex-basis: 33.333%;
@@ -29,35 +30,56 @@
     .project-box {
       &:hover {
         box-shadow: 0 20px 30px rgba(0, 0, 0, 0.12);
-        transform: translate(0px, -10px);
-        z-index: -100000;
+        transform: translate(0px, -6px);
       }
+      display: flex;
+      flex-direction: column;
       box-shadow: 0 20px 20px rgba(0, 0, 0, 0.08);
       transition: all 200ms cubic-bezier(0.25, 0.1, 0.25, 1);
       width: 100%;
-      height: 420px;
       margin: 10px 0;
       text-align: left;
       background: white;
+      border-radius: 4px;
+      overflow: hidden;
 
       .img {
         display: block;
-        height: 180px;
-        background: azure;
-        background-position-x: center;
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: 360px;
+        aspect-ratio: 16 / 9;
+        width: 100%;
+        background: #f3f5f7;
+        border-bottom: 1px solid $lightgray;
+        overflow: hidden;
+
+        a,
+        img {
+          display: block;
+          width: 100%;
+          height: 100%;
+        }
+
+        img {
+          object-fit: cover;
+          object-position: top center;
+        }
       }
       .body {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
         padding: 20px;
         .content {
-          height: 80px;
+          flex: 1;
+          margin: 0 0 12px 0;
         }
         .heading {
           font-size: 20px;
           font-weight: 600;
-          margin-bottom: 10px;
+          margin: 0 0 10px 0;
+        }
+        .project-link {
+          text-decoration: underline;
+          color: #268bd2;
         }
       }
     }

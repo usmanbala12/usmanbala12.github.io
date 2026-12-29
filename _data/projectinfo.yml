@@ -1,19 +1,41 @@
-- title: pythononline
-  description: Web based python learning platform with an integrated interpreter.
+- title: Python Online
+  description: A web-based Python learning platform with interactive coding exercises, real-time code execution, and progress tracking for aspiring developers.
   year: 2024
   category: Fullstack
-  link: ''
-  preview: /assets/img/pythononline/thumbnail.png
-  color: "#7393B3"
+  preview: /assets/python-online.jpeg
+  imageAlt: Python code on a screen with colorful syntax highlighting
   url: "https://github.com/usmanbala12/pythononline"
 
+- title: PaperMind
+  description: A document digitization application with PDF to searchable PDF conversion, OCR, and Intelligent file naming based on content and cloud storage integration.
+  year: 2024
+  category: .Net Windows
+  preview: /assets/papermind.jpeg
+  imageAlt: Document management project
+  url: "https://github.com/usmanbala12/papermind"
+
+- title: Sentiment Analysis
+  description: A sentiment analysis logistics regression model trained on the twitter sentiment140 dataset with a streamlit User Interface for easy access
+  year: 2025
+  category: Machine Learning
+  preview: /assets/sentiment-analysis.png
+  imageAlt: Sentiment Analysis Project
+  url: "https://github.com/usmanbala12/sentiment-analysis"
+
+- title: Auto MPG Predictor
+  description: A Machine Learning model to predict the MPG of a car based on its features, trained on the Auto MPG dataset.
+  year: 2025
+  category: Machine Learning
+  preview: /assets/auto-mpg.png
+  imageAlt: Auto MPG Predictor Project
+  url: "https://github.com/usmanbala12/auto-mpg-predictor"
+
 - title: rebateboard
-  description: Forex and crypto rebates platform 
+  description: Forex and crypto rebates platform
   year: 2025
   category: Backend
-  link: ''
   preview: /assets/img/rebateboard/thumbnail.png
-  color: "#7393B4"
+  imageAlt: RebateBoard forex and crypto rebates platform
   url: "https://rebateboard.com"
 
 # - title: Machine Learning Projects
